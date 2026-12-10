@@ -18,7 +18,7 @@ if not api_key:
 client = genai.Client(api_key=api_key)
 
 # Load Gemini model
-model = "gemini-3.8-flash"
+model = "gemini-3.5-flash-lite"
 
 # Application title
 st.title("✍️ AI Content Generator")
